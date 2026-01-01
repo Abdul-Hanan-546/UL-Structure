@@ -1,16 +1,34 @@
-# user_profile
+# Flutter Users List App 
 
-A new Flutter project.
+This Flutter application was developed as part of the Flutter Developers Internship.
 
-## Getting Started
+## Project Overview
+The main purpose of this app is to fetch data from a public REST API and display it in a clean and simple user interface.
 
-This project is a starting point for a Flutter application.
+## Features
+- Fetches user data from a public API
+- Parses JSON data into Dart models
+- Displays users in a list view
+- Shows a loading indicator while data is being fetched
+- Displays an error message if the internet connection fails
+- Basic and clean UI suitable for an internship task
 
-A few resources to get you started if this is your first Flutter project:
+## API Used
+- JSONPlaceholder Users API  
+  https://jsonplaceholder.typicode.com/users
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Technologies Used
+- Flutter
+- Dart
+- http package
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run the Project
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run the app using `flutter run`
+
+## Internship Task
+This project fulfills the requirements of **Week 4: API Integration and Networking**, including:
+- HTTP requests
+- JSON parsing
+- Loading and error handling
